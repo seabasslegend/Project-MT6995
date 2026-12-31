@@ -4,6 +4,8 @@ This repository is dedicated to studying MediaTek's MT6995 SoC, with an initial
 focus on BootROM (BROM) and preloader behavior observed on the OPPO Find X10 Pro
 Max (CPH2913, `k6995v1_64`).
 
+_This mainly serves as a collection of knowledge._
+
 ## Documents
 
 - [MT6995 BROM research dossier](docs/MT6995_BROM_DOSSIER.md) — observed BROM
@@ -16,8 +18,7 @@ The dossier is an AI-assisted research record, not an official MediaTek or OPPO
 specification. Observations come from a single retail handset and specific
 firmware/tool versions; verify independently before using them for flashing,
 repair, or security decisions. No storage or eFuse writes were made during the
-recorded experiments. Device-specific MEID/SOCID values are intentionally
-omitted from the public documents.
+recorded experiments thus far.
 
 ## License
 
